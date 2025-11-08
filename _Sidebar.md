@@ -1,20 +1,20 @@
-### [Home](Home)
+## [Home](Home)
 
-### [Installation](Installation)
-<h4>
+## [Installation](Installation)
+<h3>
 
-   - [Using Roblox](Installation#using-roblox)
-   - [Using pesde](Installation#using-pesde)
+ - [Using Roblox](Installation#using-roblox)
+- [Using pesde](Installation#using-pesde)
 
-</h4>
+</h3>
 
-### [Decoding](Decoding)
-<h4>
+## [Decoding](Decoding)
+<h3>
 
-   - [Basic Usage](Decoding#basic-usage)
-   - [Functions](Decoding#functions)
-   - [Types](Decoding#types)
+- [Basic Usage](Decoding#basic-usage)
+- [Functions](Decoding#functions)
+- [Types](Decoding#types)
 
-</h4>
+</h3>
 
-### [Encoding (planned)](Encoding)
+## [Encoding (planned)](Encoding)
