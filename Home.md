@@ -2,25 +2,25 @@
 
 <h3>
 
-1. [Installation](Installation.md)
+1. [Installation](Installation)
 
-   - [ Using Roblox](Installation.md#using-roblox)
-   - [ Using pesde](Installation.md#using-pesde)
-
-</h3>
-
-<h3>
-
-2. [Decoding](Decoding.md)
-
-   - [ Basic Usage](Decoding.md#basic-usage)
-   - [ Functions](Decoding.md#functions)
-   - [ Types](Decoding.md#types)
+   - [ Using Roblox](Installation#using-roblox)
+   - [ Using pesde](Installation#using-pesde)
 
 </h3>
 
 <h3>
 
-3. [Encoding (planned)](Encoding.md)
+2. [Decoding](Decoding)
+
+   - [ Basic Usage](Decoding#basic-usage)
+   - [ Functions](Decoding#functions)
+   - [ Types](Decoding#types)
+
+</h3>
+
+<h3>
+
+3. [Encoding (planned)](Encoding)
 
 </h3>

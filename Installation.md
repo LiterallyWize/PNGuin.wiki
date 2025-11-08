@@ -11,5 +11,7 @@ pesde install
 <br>
 
 <div align="center">
-	<a href="Decoding.md" class="btn"><b>Next</b> (Decoding) <b>»</b></a>
+
+[**Next** (Decoding) **»**](Decoding)
+
 </div>

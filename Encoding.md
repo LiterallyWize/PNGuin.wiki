@@ -3,5 +3,7 @@
 <br>
 
 <div align="center">
-	<a href="Decoding.md" class="btn"><b>« Previous</b> (Decoding)</a>
+
+[**« Previous** (Decoding)](Decoding)
+
 </div>

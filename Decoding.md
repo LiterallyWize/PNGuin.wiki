@@ -105,9 +105,9 @@ The below types are subject to change *heavily* in major versions!
 <br>
 
 <div align="center">
-	<a href="Installation.md" class="btn"><b>« Previous</b> (Installation)</a>
-	ㅤ
-	<a href="Encoding.md" class="btn"><b>Next</b> (Encoding) <b>»</b></a>
-</div>
 
-<br>
+[**« Previous** (Installation)](Installation)
+ㅤ
+[**Next** (Encoding) **»**](Encoding)
+
+</div>
