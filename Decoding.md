@@ -54,7 +54,7 @@ The below types are subject to change *heavily* in major versions!
 | ---------- | ----------- | ----------------------- | -------------------------------------------------------------------------------------------------------- |
 | IDAT       | `buffer`    | N/A                     | Contains all collected [IDAT](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IDAT) chunk data |
 | PLTE       | `buffer`    | N/A                     | Contains [PLTE](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.PLTE) chunk data               |
-| tRNS       | `buffer`    | N/A                     | Contains [tRNS](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.tRNS) chunk data               |
+| tRNS       | `buffer?`    | N/A                     | Contains [tRNS](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.tRNS) chunk data               |
 | width      | `number`    | 0-2<sup>32</sup>        | Width of image (pixels)                                                                                  |
 | height     | `number`    | 0-2<sup>32</sup>        | Height of image (pixels)                                                                                 |
 | bitDepth   | `number`    | 1-2-4-8-16              | Bit depth of image from [IHDR](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IHDR)           |
