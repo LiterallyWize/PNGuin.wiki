@@ -1,35 +1,24 @@
-<h3><details>
-<summary><a href="Installation">1. Installation</a></summary>
+<h3>
 
-<h5>
+- [Installation](Installation)
 
-- [Using Roblox](Installation#using-roblox)
-- [Using pesde](Installation#using-pesde)
+   - [ Using Roblox](Installation#using-roblox)
+   - [ Using pesde](Installation#using-pesde)
 
-</h5>
+</h3>
 
-</details></h3>
+<h3>
 
-<h3><details>
-<summary><a href="Decoding">2. Decoding</a></summary>
+- [Decoding](Decoding)
 
-<h5>
+   - [ Basic Usage](Decoding#basic-usage)
+   - [ Functions](Decoding#functions)
+   - [ Types](Decoding#types)
 
-- [Basic Usage](Decoding#basic-usage)
-- [Functions](Decoding#functions)
-- [Types](Decoding#types)
+</h3>
 
-</h5>
+<h3>
 
-</details></h3>
+- [Encoding (planned)](Encoding)
 
-<h3><details>
-<summary><a href="Encoding">3. Encoding (planned)</a></summary>
-
-<h5>
-
-- [...](Encoding)
-
-</h5>
-
-</details></h3>
+</h3>

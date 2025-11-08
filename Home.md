@@ -2,7 +2,7 @@
 
 <h3>
 
-1. [Installation](Installation)
+- [Installation](Installation)
 
    - [ Using Roblox](Installation#using-roblox)
    - [ Using pesde](Installation#using-pesde)
@@ -11,7 +11,7 @@
 
 <h3>
 
-2. [Decoding](Decoding)
+- [Decoding](Decoding)
 
    - [ Basic Usage](Decoding#basic-usage)
    - [ Functions](Decoding#functions)
@@ -21,6 +21,6 @@
 
 <h3>
 
-3. [Encoding (planned)](Encoding)
+- [Encoding (planned)](Encoding)
 
 </h3>
