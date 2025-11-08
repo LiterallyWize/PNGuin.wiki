@@ -29,7 +29,7 @@ Parses and extracts info from binary PNG data
 
 | Return              | Description    |
 | ------------------- | -------------- |
-| [PNGInfo](#pnginfo) | Extracted info |
+| [**PNGInfo**](#pnginfo) | Extracted info |
 
 <br>
 
@@ -52,15 +52,15 @@ The below types are subject to change *heavily* in major versions!
 
 | Property   | Type        | Values                  | Description                                                                                              |
 | ---------- | ----------- | ----------------------- | -------------------------------------------------------------------------------------------------------- |
-| IDAT       | `buffer`    | N/A                     | Contains all collected [IDAT](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IDAT) chunk data |
-| PLTE       | `buffer`    | N/A                     | Contains [PLTE](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.PLTE) chunk data               |
-| tRNS       | `buffer?`    | N/A                     | Contains [tRNS](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.tRNS) chunk data               |
+| IDAT       | `buffer`    | N/A                     | Contains all collected [**IDAT**](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IDAT) chunk data |
+| PLTE       | `buffer`    | N/A                     | Contains [**PLTE**](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.PLTE) chunk data               |
+| tRNS       | `buffer?`    | N/A                     | Contains [**tRNS**](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.tRNS) chunk data               |
 | width      | `number`    | 0-2<sup>32</sup>        | Width of image (pixels)                                                                                  |
 | height     | `number`    | 0-2<sup>32</sup>        | Height of image (pixels)                                                                                 |
-| bitDepth   | `number`    | 1-2-4-8-16              | Bit depth of image from [IHDR](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IHDR)           |
-| colorType  | `ColorType` | [ColorType](#colortype) | Color type of image from [IHDR](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IHDR)          |
+| bitDepth   | `number`    | 1-2-4-8-16              | Bit depth of image from [**IHDR**](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IHDR)           |
+| colorType  | `ColorType` | [**ColorType**](#colortype) | Color type of image from [**IHDR**](https://www.libpng.org/pub/png/spec/1.2/PNG-Chunks.html#C.IHDR)          |
 | channels   | `number`    | 1-4                     | Number of channels based on color type                                                                   |
-| DecodeRGBA | `function`  | N/A                     | See [PNGInfo:DecodeRGBA()](#pnginfodecodergba)                                                           |
+| DecodeRGBA | `function`  | N/A                     | See [**PNGInfo:DecodeRGBA()**](#pnginfodecodergba)                                                           |
 
 <details>
 <summary><b>See code</b></summary>

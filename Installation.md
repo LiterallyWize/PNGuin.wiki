@@ -4,7 +4,7 @@
 <br>
 
 ## Using [pesde](https://github.com/pesde-pkg/pesde)
-[PNGuin is available as a pesde package](https://pesde.dev/packages/literallywize/pnguin), and can be installed using the following commands:
+[**PNGuin is available as a pesde package**](https://pesde.dev/packages/literallywize/pnguin), and can be installed using the following commands:
 ```bash
 pesde add literallywize/pnguin
 pesde install
