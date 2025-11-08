@@ -1,6 +1,6 @@
 # Welcome to the <a href="https://github.com/LiterallyWize/PNGuin"><img height="44" alt="PNGuin" src="https://raw.githubusercontent.com/LiterallyWize/PNGuin/refs/heads/main/assets/PNGuin.png"/></a>Wiki!
 
-<h3><a id="">
+<a id="home-info" aria-label="Permalink: home-info" href="#home-info"><h3>
 
 - [Installation](Installation.md)
   - [Using Roblox](Installation.md#using-roblox)
@@ -13,4 +13,4 @@
 
 - [Encoding (planned)](Encoding.md)
 
-</a></h3>
+</h3></a>
