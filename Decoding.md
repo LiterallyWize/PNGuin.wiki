@@ -15,6 +15,8 @@ print(`decoded in {elapsed} seconds`)
 -- e.g. pixelData can be written to an EditableImage
 ```
 
+<br>
+
 ## Functions
 
 ### `PNGuin.Extract(input)`
@@ -29,6 +31,8 @@ Parses and extracts info from binary PNG data
 | ------------------- | -------------- |
 | [PNGInfo](#pnginfo) | Extracted info |
 
+<br>
+
 ### `PNGInfo:DecodeRGBA()`
 
 Decodes pixel data into a `buffer` in RGBA order
@@ -37,6 +41,8 @@ Decodes pixel data into a `buffer` in RGBA order
 | -------- | ------------------------------- |
 | `buffer` | RGBA pixel data                 |
 | `number` | Time taken to decode in seconds |
+
+<br>
 
 ## Types
 
@@ -79,6 +85,8 @@ The below types are subject to change *heavily* in major versions!
 
 </details>
 
+<br>
+
 ### `ColorType`
 
 | Type     | Values                          |
@@ -101,3 +109,5 @@ The below types are subject to change *heavily* in major versions!
 	ㅤ
 	<a href="Encoding.md" class="btn"><b>Next</b> (Encoding) <b>»</b></a>
 </div>
+
+<br>
