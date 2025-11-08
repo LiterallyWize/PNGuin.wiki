@@ -3,7 +3,7 @@
 ## [Installation](Installation)
 <h3>
 
- - [Using Roblox](Installation#using-roblox)
+- [Using Roblox](Installation#using-roblox)
 - [Using pesde](Installation#using-pesde)
 
 </h3>

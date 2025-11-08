@@ -104,10 +104,10 @@ The below types are subject to change *heavily* in major versions!
 
 <br>
 
-<div align="center">
+<h4><div align="center">
 
-[**« Previous** (Installation)](Installation)
+[« Previous (Installation)](Installation)
 ㅤ
-[**Next** (Encoding) **»**](Encoding)
+[Next (Encoding) »](Encoding)
 
-</div>
+</div></h4>

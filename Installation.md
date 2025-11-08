@@ -10,8 +10,8 @@ pesde install
 
 <br>
 
-<div align="center">
+<h4><div align="center">
 
-[**Next** (Decoding) **»**](Decoding)
+[Next (Decoding) »](Decoding)
 
-</div>
+</div></h4>

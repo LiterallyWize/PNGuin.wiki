@@ -2,8 +2,8 @@
 
 <br>
 
-<div align="center">
+<h4><div align="center">
 
-[**« Previous** (Decoding)](Decoding)
+[« Previous (Decoding)](Decoding)
 
-</div>
+</div></h4>
